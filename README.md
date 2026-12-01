@@ -38,6 +38,8 @@ Site para apresentar minha trajetória, formação e contatos, desenvolvido com 
 
 ## Formação e desenvolvimento profissional
 
+[Central de cursos e estudos](https://github.com/bruno-b-neves/learning-journey)
+
 Curso Bacharelado em Ciência da Computação na **UNIP**, desde 2025. Também realizei formação em desenvolvimento frontend na **Arbyte**, em 2020.
 
 Minha formação complementar inclui Vue.js 2 e Web Moderno com JavaScript, da Cod3r/Udemy; UI Design, na Udemy; Responsive Web Design, no freeCodeCamp; e Introdução ao Git/GitHub, na DIO.
