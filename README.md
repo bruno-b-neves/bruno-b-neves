@@ -53,4 +53,4 @@ Os repositórios de cursos preservam os créditos dos instrutores. Os projetos a
 
 ## Contato
 
-[LinkedIn](https://www.linkedin.com/in/bruno-barbosa-neves-1b15621ab/) · [Portfólio](https://bruno-neves-frontend.netlify.app/) · **brunobneves95@gmail.com**
+[LinkedIn](https://www.linkedin.com/in/bruno-barbosa-neves-1b15621ab/) · [Portfólio](https://bruno-neves-frontend.netlify.app/) · [E-mail](mailto:brunobneves95@gmail.com)
