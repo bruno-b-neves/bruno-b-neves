@@ -1,63 +1,56 @@
-# Olá, eu sou o Bruno! 👋
-<div align="center">
+# Bruno Neves
 
-![Status do Bruno](https://github-readme-streak-stats.herokuapp.com/?user=bruno-b-neves&theme=tokyonight&locale=pt_BR&date_format=j%2Fn%5B%2FY%5D)
+**Desenvolvedor Frontend · Vue.js, Nuxt.js e JavaScript**
 
-</div>
+Desenvolvo interfaces web no CPV Grupo Educacional desde julho de 2022. Minha atuação reúne componentes reutilizáveis, layouts responsivos, consumo de APIs REST e evolução de aplicações com Vue e Nuxt.
 
-### 🚀 Sobre Mim
-Sou **Desenvolvedor Front-End** na **CPV**, focado em criar interfaces web modernas, responsivas e de alta performance. Atualmente, curso **Ciência da Computação na UNIP**, onde aprofundo meus conhecimentos em engenharia de software e algoritmos.
+[Portfólio](https://bruno-neves-frontend.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/bruno-barbosa-neves-1b15621ab/) · [E-mail](mailto:brunobneves95@gmail.com)
 
-* 🌍 Sediado no Brasil.
-* 💻 Especialista em **Vue.js** e ecossistema Front-End.
-* 🎓 Estudante de Ciência da Computação (UNIP).
-* 🎨 Apaixonado por UX/UI Design e componentes reutilizáveis.
+## Experiência
 
----
+Minha trajetória no CPV passou por infraestrutura de TI e WordPress até o desenvolvimento frontend institucional.
 
-### 🛠️ Linguagens e Ferramentas
+- Participação na migração das interfaces de WordPress para Vue.js 2 e na evolução para Vue.js 3 com Nuxt.
+- Desenvolvimento e manutenção de componentes, navegação e interfaces responsivas.
+- Consumo de APIs REST disponibilizadas pela equipe de backend.
+- Aplicação de SSR, SSG e SEO técnico conforme as necessidades das páginas.
 
-Para garantir a melhor experiência do usuário e performance, utilizo as seguintes tecnologias:
+## Tecnologias
 
-| Categoria | Tecnologias |
-| :--- | :--- |
-| **Frameworks** | ![Nuxt](https://img.shields.io/badge/Nuxt-002E3B?style=for-the-badge&logo=nuxtdotjs&logoColor=#00DC82) ![Vue.js](https://img.shields.io/badge/vuejs-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)
-| **Linguagens** | ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) |
-| **Banco de Dados** | ![Microsoft SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) |
-| **Estilização** | ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) |
-| **Ferramentas** | ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) |
+| Área | Tecnologias e práticas |
+| --- | --- |
+| Linguagens da interface | JavaScript, HTML e CSS |
+| Frameworks e bibliotecas | Vue.js 2 e 3, Nuxt.js, Vue Router e Vuex |
+| Estilização | Bootstrap e Sass/SCSS |
+| Desenvolvimento e versionamento | Git, GitHub e Webpack |
+| Interfaces | Responsividade, componentes reutilizáveis e consumo de APIs REST |
+| Design e prototipação | Figma |
 
----
+Nos projetos pessoais e estudos, também exploro Vite e Tailwind CSS.
 
-### 📂 Projetos em Destaque
+## Projeto em destaque
 
-Abaixo estão alguns dos projetos que desenvolvi para aplicar conceitos de engenharia de software e desenvolvimento full-stack:
+### [Portfólio frontend](https://github.com/bruno-b-neves/portfolio-vue)
 
-#### 🍕 [Project Pizzaria](https://github.com/bruno-b-neves/project_pizzaria)
-Sistema completo de gerenciamento para uma pizzaria (Bella Napoli), integrando uma interface moderna com um back-end robusto.
-* **Front-End:** Desenvolvido com **Nuxt 3** e **Vue.js**, focado em uma experiência de usuário fluida e responsiva.
-* **Back-End:** API construída com **Spring Boot (Java 21)**, utilizando **Spring Data JPA** para persistência de dados.
-* **Destaque:** Implementação de regras de negócio complexas, como fechamento de pedidos e cálculos de itens com persistência em banco de dados relacional.
+Site para apresentar minha trajetória, formação e contatos, desenvolvido com Vue 3, JavaScript, Vite e Bootstrap. O repositório inclui pré-renderização das páginas e verificações estáticas de HTML, metadados e recursos de produção.
 
-#### 🗄️ [Banco de Dados](https://github.com/bruno-b-neves/Banco_de_Dados)
-Repositório dedicado ao estudo e implementação de arquiteturas de dados.
-* **Modelagem:** Inclui diagramas Entidade-Relacionamento (ER) e esquemas relacionais para sistemas complexos (como o de adoção de animais).
-* **Tecnologias:** Experiência com **MySQL**, focando em integridade referencial, chaves estrangeiras (FK) e otimização de queries.
+[Acessar o site](https://bruno-neves-frontend.netlify.app/)
 
-#### ☕ [Java POO](https://github.com/bruno-b-neves/Java_POO)
-Projetos focados nos pilares da Programação Orientada a Objetos utilizando Java.
-* **Conceitos Aplicados:** Demonstração prática de **Herança**, **Encapsulamento**, **Polimorfismo** e **Abstração**.
-* **Estrutura:** Desenvolvimento de classes bem estruturadas com métodos construtores, getters/setters e lógica de domínio limpa.
+## Formação e desenvolvimento profissional
 
----
+Curso Bacharelado em Ciência da Computação na **UNIP**, desde 2025. Também realizei formação em desenvolvimento frontend na **Arbyte**, em 2020.
 
-### 📫 Vamos nos conectar?
-Gosto de trocar experiências sobre Vue, Nuxt e os desafios do mundo Front-End!
+Minha formação complementar inclui Vue.js 2 e Web Moderno com JavaScript, da Cod3r/Udemy; UI Design, na Udemy; Responsive Web Design, no freeCodeCamp; e Introdução ao Git/GitHub, na DIO.
 
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://br.linkedin.com/in/bruno-barbosa-neves-1b15621ab)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:brunobneves95@gmail.com)
+| Repositório | Contexto |
+| --- | --- |
+| [Curso de Vue.js](https://github.com/bruno-b-neves/curso-de-vuejs) | Exercícios e projetos guiados da Cod3r, com Vue 2, componentes, rotas e estado. |
+| [Web Moderno](https://github.com/bruno-b-neves/curso-web-morderno) | Exercícios e projetos guiados de desenvolvimento web da Cod3r. |
+| [Estudos de JavaScript](https://github.com/bruno-b-neves/curso-javascript-e-typescript) | Curso de Luiz Otávio Miranda, com progresso registrado em JavaScript básico. |
+| [Ciência da Computação](https://github.com/bruno-b-neves/unip-ciencia-computacao) | Cadernos, exercícios e atividades acadêmicas organizados por disciplina. |
 
----
-<div align="center">
-  <sub>Desenvolvido por Bruno Neves e muitas xícaras de cafeína.</sub>
-</div>
+Os repositórios de cursos preservam os créditos dos instrutores. Os projetos acadêmicos e os estudos complementares de Java, SQL e React fazem parte da minha formação.
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/bruno-barbosa-neves-1b15621ab/) · [Portfólio](https://bruno-neves-frontend.netlify.app/) · **brunobneves95@gmail.com**
